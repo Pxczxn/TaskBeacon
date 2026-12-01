@@ -1,0 +1,16 @@
+{
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "powershell.exe -NoProfile -ExecutionPolicy Bypass -File \"C:/path/to/TaskBeacon/hooks/notify.ps1\" -App WorkBuddy",
+            "timeout": 10,
+            "statusMessage": "Sending TaskBeacon notification"
+          }
+        ]
+      }
+    ]
+  }
+}

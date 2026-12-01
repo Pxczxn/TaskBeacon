@@ -1,0 +1,30 @@
+# Gradle
+.gradle/
+build/
+!forge-1.20.1/gradle/wrapper/gradle-wrapper.jar
+
+# Game run directories
+run/
+*/run/
+crash-reports/
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.classpath
+.project
+.settings/
+bin/
+eclipse/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# WorkBuddy internal
+.workbuddy/
+
+# Logs
+*.log

@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "hooks": {
+    "stop": [
+      {
+        "command": "powershell.exe -NoProfile -ExecutionPolicy Bypass -File \"C:/path/to/TaskBeacon/hooks/notify.ps1\" -App Cursor",
+        "timeout": 10
+      }
+    ]
+  }
+}
